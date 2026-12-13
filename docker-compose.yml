@@ -5,5 +5,8 @@ services:
     ports:
       - "5216:5216"
     volumes:
-      - ./data:/myspeed/data
+      - myspeed:/myspeed/data
     restart: unless-stopped
+
+volumes:
+  myspeed:
